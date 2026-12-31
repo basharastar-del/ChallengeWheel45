@@ -1,0 +1,15 @@
+name: ChallengeWheelPlugin
+main: com.pvortex.wheel.ChallengeWheelPlugin
+version: 1.0.0
+api-version: '1.21'
+author: pVorteX
+commands:
+  wheel:
+    description: إدارة عجلة الحظ والحصول على آيتم العجلة
+    usage: /wheel <give|spin|reload|remove>
+    permission: challengewheel.use
+permissions:
+  challengewheel.use:
+    default: true
+  challengewheel.admin:
+    default: op
